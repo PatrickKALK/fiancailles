@@ -94,7 +94,7 @@ button:focus-visible,.rsvp a:focus-visible{outline:3px solid var(--soft);outline
     <p class="time">—&nbsp;17h00&nbsp;—</p>
     <p class="place">Salle de fête Sunamite<br>Kashamata, route de Lubumbashi</p>
     <p class="mapl"><a href="https://maps.app.goo.gl/z624KHAVN6RT1tZf7" target="_blank" rel="noopener">Voir l'itinéraire sur Google Maps</a></p>
-    <p class="seats" id="seats">70 invités · invitation personnelle</p>
+    <p class="seats" id="seats">Invitation personnelle</p>
   </main>
 
   <section class="gal" aria-label="Galerie photos">
@@ -136,7 +136,7 @@ button:focus-visible,.rsvp a:focus-visible{outline:3px solid var(--soft);outline
 {
   const $ = i => document.getElementById(i);
   // Lien personnel : #couple-albert-kabala ou #salome. Les accents sont remis ici.
-  const accents = {salome: 'Salomé', benedicte: 'Bénédicte', cedric: 'Cédric', josue: 'Josué', cesar: 'César'};
+  const accents = {salome: 'Salomé', benedicte: 'Bénédicte', cedric: 'Cédric', josue: 'Josué', cesar: 'César', moise: 'Moïse', gedeon: 'Gédéon', chimene: 'Chimène', jephte: 'Jephté', dieudonne: 'Dieudonné', isaie: 'Isaïe'};
   const parse = () => {
     const words = decodeURIComponent(location.hash.slice(1)).toLowerCase().split(/[-_\s]+/).filter(Boolean);
     const couple = words[0] === 'couple';
@@ -154,7 +154,7 @@ button:focus-visible,.rsvp a:focus-visible{outline:3px solid var(--soft);outline
       : couple ? 'Cher couple ' + name + ','
       : /^Maman\b/.test(name) ? 'Chère ' + name + ','
       : 'Cher(e) ' + name + ',';
-    $('seats').textContent = !name ? '70 invités · invitation personnelle'
+    $('seats').textContent = !name ? 'Invitation personnelle'
       : couple ? 'Invitation personnelle · valable pour 2 personnes'
       : 'Invitation personnelle · valable pour 1 personne';
   };
