@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiançailles de Gédéon et Heureuse</title>
+<meta name="claude:search" content="Carte d'invitation en ligne pour des fiançailles le 2 janvier 2027. L'invité voit son nom, le monogramme des fiancés, la date, l'heure, le lieu avec un lien d'itinéraire, une galerie de photos du couple à faire défiler, une musique douce à lancer, un compte à rebours et comment confirmer sa présence. Arche beige sur fond crème, bouquet de fleurs blanches et feuillage vert, comme un faire-part de mariage élégant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cinzel:wght@500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3eee6,#2b2a24);--arch:light-dark(#d6cdb9,#4a463b);--green:light-dark(#4f5a3f,#d9dfc9);--white:#fffdf8;--soft:light-dark(#6c6a55,#c9c3b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color:var(--green);font:17px/1.55 "Cormorant Garamond",Georgia,serif;overflow-x:clip;padding:24px 16px 40px;
+background:radial-gradient(ellipse at 20% 30%,light-dark(#fffaf3,#35332b) 0 18%,transparent 40%),radial-gradient(ellipse at 80% 70%,light-dark(#fbf6ee,#33312a) 0 15%,transparent 38%),var(--bg)}
+.wrap{max-width:520px;margin:0 auto;position:relative;padding-top:120px}
+svg.flowers{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(440px,96%);height:auto;z-index:2;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))}
+.arch{background:var(--arch);border-radius:999px 999px 6px 6px/ 260px 260px 6px 6px;padding:140px clamp(18px,6vw,44px) 40px;text-align:center;box-shadow:0 22px 40px rgba(60,50,30,.25)}
+.hello{font:italic 500 19px/1.3 "Cormorant Garamond",serif;color:var(--soft);margin:0 0 18px}
+.mono{position:relative;height:200px;display:grid;place-items:center;margin:0 0 18px}
+.mono span{font:400 190px/1 "Bodoni Moda",serif;color:var(--white);letter-spacing:-.08em;text-shadow:0 2px 6px rgba(0,0,0,.08)}
+.mono h1{position:absolute;inset:auto 0;top:50%;transform:translateY(-50%);margin:0;font:600 clamp(24px,7vw,34px)/1.1 Cinzel,serif;color:var(--green);letter-spacing:.06em}
+.lead{font:600 14px/1.8 Cinzel,serif;letter-spacing:.12em;margin:0 auto 28px;max-width:28em}
+.date{display:flex;justify-content:center;align-items:center;gap:clamp(10px,4vw,22px);font:400 clamp(52px,15vw,74px)/1 "Bodoni Moda",serif;color:var(--white);margin:0 0 12px;text-shadow:0 2px 6px rgba(0,0,0,.1)}
+.date i{width:1px;height:.9em;background:var(--white);opacity:.8}
+.time{font:500 24px/1.2 "Bodoni Moda",serif;color:var(--white);margin:0 0 28px}
+.place{font:600 18px/1.45 "Cormorant Garamond",serif;margin:0 0 6px}
+.mapl{margin:4px 0 14px}.mapl a{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:999px;border:1px solid var(--green);color:var(--green);font:600 13px Cinzel,serif;letter-spacing:.08em;text-decoration:none;background:light-dark(#e3dccb,#55503f)}.mapl a:focus-visible{outline:3px solid var(--soft);outline-offset:2px}
+.seats{font:italic 500 16px "Cormorant Garamond",serif;color:var(--soft);margin:0}
+section{max-width:520px;margin:28px auto 0;text-align:center}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 24px}
+.cd div{background:light-dark(#fffaf3,#35332b);border:1px solid var(--arch);border-radius:6px;padding:10px 2px}
+.cd strong{display:block;font:500 28px/1.1 "Bodoni Moda",serif}
+.cd small{font-size:14px;color:var(--soft)}
+.note{margin:0 0 14px}
+.rsvp{display:grid;gap:10px}
+button,.rsvp a{display:flex;align-items:center;justify-content:center;text-decoration:none;font:600 14px Cinzel,serif;letter-spacing:.08em;min-height:48px;border-radius:999px;border:1px solid var(--green);padding:10px 22px;cursor:pointer;background:transparent;color:var(--green)}
+button.main,.rsvp a.main{background:var(--green);color:var(--bg)}
+button:focus-visible,.rsvp a:focus-visible{outline:3px solid var(--soft);outline-offset:2px}
+#msg{min-height:1.4em;font-size:16px;color:var(--soft);margin:10px 0 0}
+.gal h2{font:600 22px/1.2 Cinzel,serif;letter-spacing:.08em;margin:8px 0 4px}
+.gal p{margin:0 0 14px;color:var(--soft);font-style:italic}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 10px;scrollbar-width:none;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 82%;margin:0;scroll-snap-align:center;border-radius:180px 180px 6px 6px/120px 120px 6px 6px;overflow:hidden;background:var(--arch);box-shadow:0 14px 28px rgba(60,50,30,.22);aspect-ratio:2/3}
+.track img{width:100%;height:100%;object-fit:cover;display:block}
+.nav{display:flex;justify-content:center;align-items:center;gap:14px;margin:6px 0 26px}
+.nav button{width:48px;padding:0;font-size:20px;letter-spacing:0}
+.dots{display:flex;gap:8px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--arch)}.dots i.on{background:var(--green)}
+#music{position:fixed;right:16px;bottom:16px;z-index:9;width:52px;height:52px;padding:0;border-radius:50%;font-size:22px;letter-spacing:0;background:var(--green);color:var(--bg);border:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+#music.off{background:light-dark(#fffaf3,#35332b);color:var(--green);border:1px solid var(--green)}
+@media (prefers-reduced-motion:no-preference){#music:not(.off){animation:beat 2s ease-in-out infinite}@keyframes beat{50%{transform:scale(1.07)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <svg class="flowers" viewBox="0 0 440 240" aria-hidden="true">
+    <defs>
+      <radialGradient id="pet" cx=".5" cy=".6" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e4da"/></radialGradient>
+      <g id="leaf"><path d="M0 0 C10 -8 26 -8 36 0 C26 8 10 8 0 0Z" fill="#3f5a3a"/><path d="M0 0 H34" stroke="#2d4429" stroke-width="1"/></g>
+      <g id="fern"><path d="M0 0 Q30 -40 70 -60" fill="none" stroke="#6f8a5f" stroke-width="1.6"/>
+        <g fill="#7f9a6e"><ellipse cx="14" cy="-14" rx="7" ry="2.5" transform="rotate(-70 14 -14)"/><ellipse cx="26" cy="-26" rx="7" ry="2.5" transform="rotate(-60 26 -26)"/><ellipse cx="40" cy="-38" rx="7" ry="2.5" transform="rotate(-50 40 -38)"/><ellipse cx="54" cy="-48" rx="7" ry="2.5" transform="rotate(-40 54 -48)"/>
+        <ellipse cx="22" cy="-10" rx="7" ry="2.5" transform="rotate(10 22 -10)"/><ellipse cx="36" cy="-22" rx="7" ry="2.5" transform="rotate(5 36 -22)"/><ellipse cx="50" cy="-34" rx="7" ry="2.5" transform="rotate(0 50 -34)"/></g></g>
+      <g id="rose">
+        <g fill="url(#pet)" stroke="#d9d2c4" stroke-width=".8">
+          <ellipse cx="0" cy="-22" rx="18" ry="24"/><ellipse cx="0" cy="-22" rx="18" ry="24" transform="rotate(72)"/><ellipse cx="0" cy="-22" rx="18" ry="24" transform="rotate(144)"/><ellipse cx="0" cy="-22" rx="18" ry="24" transform="rotate(216)"/><ellipse cx="0" cy="-22" rx="18" ry="24" transform="rotate(288)"/>
+          <ellipse cx="0" cy="-12" rx="11" ry="14" transform="rotate(36)"/><ellipse cx="0" cy="-12" rx="11" ry="14" transform="rotate(156)"/><ellipse cx="0" cy="-12" rx="11" ry="14" transform="rotate(276)"/>
+        </g>
+        <circle r="5" fill="#e7cf8f"/>
+      </g>
+    </defs>
+    <use href="#fern" transform="translate(150 150) rotate(-150) scale(1.4)"/>
+    <use href="#fern" transform="translate(290 150) scale(-1.4 1.4) rotate(-150)"/>
+    <use href="#fern" transform="translate(180 170) rotate(160) scale(1.1)"/>
+    <use href="#fern" transform="translate(260 170) scale(-1.1 1.1) rotate(160)"/>
+    <use href="#leaf" transform="translate(150 140) rotate(200) scale(1.4)"/>
+    <use href="#leaf" transform="translate(290 140) rotate(-20) scale(1.4)"/>
+    <use href="#leaf" transform="translate(190 170) rotate(120) scale(1.2)"/>
+    <use href="#leaf" transform="translate(250 170) rotate(60) scale(1.2)"/>
+    <use href="#leaf" transform="translate(220 175) rotate(90) scale(1.3)"/>
+    <use href="#leaf" transform="translate(170 110) rotate(230) scale(1.1)"/>
+    <use href="#leaf" transform="translate(270 110) rotate(-50) scale(1.1)"/>
+    <use href="#rose" transform="translate(175 120) scale(.8)"/>
+    <use href="#rose" transform="translate(268 118) scale(.85)"/>
+    <use href="#rose" transform="translate(222 105) scale(1.25)"/>
+    <use href="#rose" transform="translate(200 150) scale(.55)"/>
+    <use href="#rose" transform="translate(246 152) scale(.6)"/>
+  </svg>
+
+  <main class="arch">
+    <p class="hello" id="hello">Cher invité, chère invitée,</p>
+    <div class="mono"><span aria-hidden="true">GH</span><h1>Gédéon &amp; Heureuse</h1></div>
+    <p class="lead">Deux cœurs, une promesse…<br>Nous serions tellement heureux de partager avec vous le doux moment de nos fiançailles.</p>
+    <div class="date" aria-label="2 janvier 2027"><span>02</span><i></i><span>01</span><i></i><span>27</span></div>
+    <p class="time">—&nbsp;17h00&nbsp;—</p>
+    <p class="place">Salle de fête Sunamite<br>Kashamata, route de Lubumbashi</p>
+    <p class="mapl"><a href="https://maps.app.goo.gl/z624KHAVN6RT1tZf7" target="_blank" rel="noopener">Voir l'itinéraire sur Google Maps</a></p>
+    <p class="seats" id="seats">70 invités · invitation personnelle</p>
+  </main>
+
+  <section class="gal" aria-label="Galerie photos">
+    <h2>Nos instants</h2>
+    <p>Gédéon &amp; Heureuse</p>
+    <div class="track" id="track" tabindex="0">
+      <figure><img src="photos/photo1.jpg" alt="Gédéon et Heureuse, front contre front" width="900" height="1350"></figure>
+      <figure><img src="photos/photo2.jpg" alt="Gédéon sourit, Heureuse blottie contre lui" width="900" height="1350"></figure>
+      <figure><img src="photos/photo3.jpg" alt="Gédéon et Heureuse se regardent en souriant" width="900" height="1343"></figure>
+      <figure><img src="photos/photo4.jpg" alt="Heureuse embrasse Gédéon, un bouquet de fleurs dans les bras" width="720" height="1080"></figure>
+    </div>
+    <div class="nav">
+      <button id="prev" aria-label="Photo précédente">‹</button>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+      <button id="next" aria-label="Photo suivante">›</button>
+    </div>
+  </section>
+
+  <section>
+    <div class="cd" aria-live="off">
+      <div><strong id="d">–</strong><small>jours</small></div>
+      <div><strong id="h">–</strong><small>heures</small></div>
+      <div><strong id="m">–</strong><small>minutes</small></div>
+      <div><strong id="s">–</strong><small>secondes</small></div>
+    </div>
+    <p class="note">Merci de confirmer votre présence aux fiancés. Le bouton ouvre WhatsApp avec votre message déjà écrit : il ne reste qu'à l'envoyer.</p>
+    <div class="rsvp">
+      <a class="main" id="yes" href="https://wa.me/243995773339" target="_blank" rel="noopener">Je serai présent(e)</a>
+      <a id="no" href="https://wa.me/243995773339" target="_blank" rel="noopener">Je ne pourrai pas venir</a>
+    </div>
+    <p id="msg">Sans WhatsApp, appelez ou écrivez par SMS au <b>+243 995 773 339</b>.</p>
+  </section>
+</div>
+
+<button id="music" class="off" aria-label="Lancer la musique" aria-pressed="false">♪</button>
+<audio id="song" src="musique/fiancailles.mp3" loop preload="none"></audio>
+
+<script>
+{
+  const $ = i => document.getElementById(i);
+  // Lien personnel : #couple-albert-kabala ou #salome. Les accents sont remis ici.
+  const accents = {salome: 'Salomé', benedicte: 'Bénédicte', cedric: 'Cédric', josue: 'Josué', cesar: 'César'};
+  const parse = () => {
+    const words = decodeURIComponent(location.hash.slice(1)).toLowerCase().split(/[-_\s]+/).filter(Boolean);
+    const couple = words[0] === 'couple';
+    if (couple) words.shift();
+    const name = words.map(w => accents[w] || w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    return {couple, name};
+  };
+  const guest = () => {
+    const {couple, name} = parse();
+    return name ? (couple ? 'Le couple ' + name : name) : '';
+  };
+  const showGuest = () => {
+    const {couple, name} = parse();
+    $('hello').textContent = !name ? 'Cher invité, chère invitée,'
+      : couple ? 'Cher couple ' + name + ','
+      : /^Maman\b/.test(name) ? 'Chère ' + name + ','
+      : 'Cher(e) ' + name + ',';
+    $('seats').textContent = !name ? '70 invités · invitation personnelle'
+      : couple ? 'Invitation personnelle · valable pour 2 personnes'
+      : 'Invitation personnelle · valable pour 1 personne';
+  };
+  showGuest();
+  addEventListener('hashchange', showGuest);
+
+  const target = new Date(2027, 0, 2, 17, 0, 0);
+  const pad = n => String(n).padStart(2, '0');
+  const tick = () => {
+    const t = Math.max(0, target - new Date()) / 1000;
+    $('d').textContent = Math.floor(t / 86400);
+    $('h').textContent = pad(Math.floor(t % 86400 / 3600));
+    $('m').textContent = pad(Math.floor(t % 3600 / 60));
+    $('s').textContent = pad(Math.floor(t % 60));
+  };
+  tick();
+  setInterval(tick, 1000);
+
+  const wa = text => 'https://wa.me/243995773339?text=' + encodeURIComponent(text);
+  const setLinks = () => {
+    const {couple, name} = parse();
+    const hi = 'Bonjour Gédéon et Heureuse' + (name ? ", c'est " + (couple ? 'le couple ' : '') + name + '. ' : '. ');
+    const yes = couple ? 'Nous confirmons notre présence' : 'Je confirme ma présence';
+    const no = couple ? 'Nous ne pourrons malheureusement pas être présents' : 'Je ne pourrai malheureusement pas être présent(e)';
+    const bravo = couple ? 'Toutes nos félicitations !' : 'Toutes mes félicitations !';
+    $('yes').href = wa(hi + yes + ' à vos fiançailles du samedi 2 janvier 2027 à 17h00, salle Sunamite. ' + bravo);
+    $('no').href = wa(hi + no + ' à vos fiançailles du 2 janvier 2027. ' + bravo);
+  };
+  setLinks();
+
+  // Musique : démarre au premier toucher sur la page, le bouton ♪ l'arrête ou la relance.
+  const song = $('song'), mb = $('music');
+  song.volume = 0.55;
+  const setBtn = on => { mb.classList.toggle('off', !on); mb.setAttribute('aria-pressed', on); mb.setAttribute('aria-label', on ? 'Arrêter la musique' : 'Lancer la musique'); };
+  const play = () => song.play().then(() => setBtn(true)).catch(() => setBtn(false));
+  mb.addEventListener('click', () => song.paused ? play() : (song.pause(), setBtn(false)));
+  const first = e => { if (e.target !== mb && song.paused) play(); };
+  addEventListener('pointerdown', first, {once: true});
+  addEventListener('hashchange', setLinks);
+
+  const track = $('track'), figs = [...track.children], dots = [...$('dots').children];
+  let cur = 0;
+  const go = i => { cur = (i + figs.length) % figs.length; figs[cur].scrollIntoView({behavior: 'smooth', block: 'nearest', inline: 'center'}); };
+  $('prev').addEventListener('click', () => go(cur - 1));
+  $('next').addEventListener('click', () => go(cur + 1));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+  });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { cur = figs.indexOf(e.target); dots.forEach((d, k) => d.classList.toggle('on', k === cur)); }
+  }), {root: track, threshold: 0.6});
+  figs.forEach(f => io.observe(f));
+}
+</script>
+</body>
+</html>
