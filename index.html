@@ -136,7 +136,7 @@ button:focus-visible,.rsvp a:focus-visible{outline:3px solid var(--soft);outline
 {
   const $ = i => document.getElementById(i);
   // Lien personnel : #couple-albert-kabala ou #salome. Les accents sont remis ici.
-  const accents = {salome: 'Salomé', benedicte: 'Bénédicte', cedric: 'Cédric', josue: 'Josué', cesar: 'César', moise: 'Moïse', gedeon: 'Gédéon', chimene: 'Chimène', jephte: 'Jephté', dieudonne: 'Dieudonné', isaie: 'Isaïe'};
+  const accents = {salome: 'Salomé', benedicte: 'Bénédicte', cedric: 'Cédric', josue: 'Josué', cesar: 'César', moise: 'Moïse', gedeon: 'Gédéon', chimene: 'Chimène', jephte: 'Jephté', dieudonne: 'Dieudonné', isaie: 'Isaïe', manasse: 'Manassé'};
   const parse = () => {
     const words = decodeURIComponent(location.hash.slice(1)).toLowerCase().split(/[-_\s]+/).filter(Boolean);
     const couple = words[0] === 'couple';
